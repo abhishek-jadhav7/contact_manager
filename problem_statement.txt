@@ -1,0 +1,12 @@
+Date:31/10/2025
+1]create basic crud operation for contact management
+
+Date:1/11/2025
+1]sharing contacts between two users
+apis- share,view,unshare
+foreign key
+
+Date:3/11/2025
+1]create 5 users and 10 contacts in each user
+create a statistics api which will return the no. of contacts upload and no. of contacts shared by the user
+2]Hosting project on github
